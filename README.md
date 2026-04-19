@@ -2,7 +2,7 @@
 
 > **Data Fundamentals Project** | KIIT Deemed to be University  
 > Subject: Data Fundamentals | Academic Year: 2025–26
-
+> Done by: Anurag Sarkar
 ---
 
 ## 📋 Table of Contents
@@ -205,7 +205,7 @@ The workbook contains 4 sheets:
 ---
 
 ## 👨‍💻 Author
-
+Anurag Sarkar, 2305602
 **KIIT Deemed to be University**  
 Data Fundamentals Project — 2025–26  
 
